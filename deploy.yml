@@ -1,13 +1,7 @@
-- name: Deploy Artifact
+- name: Test Playbook
   hosts: web
 
   tasks:
-    - name: Create folder
-      file:
-        path: /tmp/deploy
-        state: directory
-
-    - name: Copy file
-      copy:
-        src: target/jenkins-ansible-1.0-SNAPSHOT.jar
-        dest: /tmp/deploy/
+    - name: Print Message
+      debug:
+        msg: "Hello Ansible"
